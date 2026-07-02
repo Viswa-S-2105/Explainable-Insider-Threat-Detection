@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Google Colab
+*.tmp
+
+# Models
+*.h5
+*.keras
+
+# OS Files
+.DS_Store
+Thumbs.db
