@@ -59,25 +59,6 @@ Contents included in this repository:
 
 ---
 
-## 📁 Repository Structure
-
-```
-Explainable-Insider-Threat-Detection
-│
-├── datasets/
-├── images/
-├── notebooks/
-├── report/
-├── models/
-├── src/
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── LICENSE
-```
-
----
-
 ## 🚀 Getting Started
 
 ### Clone the Repository
