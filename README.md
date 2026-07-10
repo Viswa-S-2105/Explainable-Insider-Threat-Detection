@@ -119,9 +119,3 @@ Performance evaluation includes:
   
 College of Engineering Guindy, 
 Anna University, Chennai
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
