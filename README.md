@@ -117,7 +117,7 @@ Performance evaluation includes:
 - Dhanush T
 - Viswa S
   
-College of Engineering, Guindy
+College of Engineering Guindy, 
 Anna University, Chennai
 
 ---
