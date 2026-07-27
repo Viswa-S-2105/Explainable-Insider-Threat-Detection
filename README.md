@@ -25,11 +25,10 @@ To improve transparency and analyst trust, the system integrates SHAP and LIME t
 
 - Python
 - Google Colab
-- TensorFlow / Keras
+- PyTorch
 - Scikit-learn
 - Pandas
 - NumPy
-- Matplotlib
 - SHAP
 - LIME
 
